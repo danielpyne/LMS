@@ -1,0 +1,56 @@
+{
+  "data-protection-hair": {
+    "intro": {
+      "questions": [
+        {
+          "text": "GDPR aims to ensure personal data is handled\u2026",
+          "choices": [
+            "Secretly and quickly",
+            "Lawfully, fairly, and securely",
+            "Only by managers",
+            "Only on paper"
+          ]
+        },
+        {
+          "text": "Which is personal data in a salon?",
+          "choices": [
+            "Client allergy information",
+            "Preferred music",
+            "Colour of the walls",
+            "Number of chairs"
+          ]
+        }
+      ],
+      "answers": [
+        1,
+        0
+      ]
+    },
+    "salon-practice": {
+      "questions": [
+        {
+          "text": "Good practice includes\u2026",
+          "choices": [
+            "Collecting all details just in case",
+            "Sharing client data with everyone",
+            "Limiting access to those who need it",
+            "Keeping records forever"
+          ]
+        },
+        {
+          "text": "Secure disposal means\u2026",
+          "choices": [
+            "Leaving files in the bin",
+            "Shredding paper records",
+            "Posting records online",
+            "Handing them to clients"
+          ]
+        }
+      ],
+      "answers": [
+        2,
+        1
+      ]
+    }
+  }
+}

@@ -1,0 +1,75 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LMS – Course</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- marked.js for Markdown rendering -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <!-- jsPDF for certificate generation -->
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <header class="bg-white border-b">
+    <div class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+      <a href="index.html" class="text-slate-600 hover:text-slate-900">&larr; All Courses</a>
+      <div class="flex items-center gap-3">
+        <a id="askLink" class="text-blue-700 hover:underline" target="_blank" rel="noopener">Ask a question</a>
+        <a id="submitLink" class="text-blue-700 hover:underline" target="_blank" rel="noopener">Submit assignment</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 py-8 grid lg:grid-cols-3 gap-8">
+    <!-- Left: Outline -->
+    <aside class="lg:col-span-1">
+      <div class="bg-white rounded-2xl shadow p-4 sticky top-4">
+        <h2 id="courseTitle" class="text-xl font-semibold mb-2">Course</h2>
+        <p id="courseSummary" class="text-sm text-slate-600 mb-4"></p>
+        <div class="h-px bg-slate-100 my-3"></div>
+        <ol id="lessonList" class="space-y-2"></ol>
+
+        <div class="mt-6 p-3 bg-slate-50 rounded-lg text-sm">
+          <div class="flex items-center justify-between">
+            <span>Progress</span>
+            <span id="progressPct" class="font-semibold">0%</span>
+          </div>
+          <div class="w-full bg-slate-200 h-2 rounded mt-2">
+            <div id="progressBar" class="bg-blue-600 h-2 rounded" style="width:0%"></div>
+          </div>
+        </div>
+
+        <div id="certificateBox" class="hidden mt-6 p-4 border rounded-xl bg-green-50">
+          <h3 class="font-semibold mb-2">Get your certificate</h3>
+          <label class="block text-sm mb-1">Your name</label>
+          <input id="certName" class="w-full border rounded-lg px-3 py-2 text-sm" placeholder="Type your name">
+          <button id="certBtn" class="mt-3 w-full bg-green-600 text-white rounded-lg px-3 py-2 hover:bg-green-700">Generate PDF</button>
+          <p class="text-xs text-slate-500 mt-2">Appears when progress ≥ 100% and pass mark achieved.</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right: Content -->
+    <section class="lg:col-span-2 space-y-6">
+      <article class="bg-white rounded-2xl shadow p-6">
+        <h2 id="lessonTitle" class="text-2xl font-semibold mb-2">Choose a lesson</h2>
+        <div id="lessonBody" class="prose max-w-none"></div>
+      </article>
+
+      <article class="bg-white rounded-2xl shadow p-6">
+        <h3 class="text-xl font-semibold mb-3">Quiz</h3>
+        <div id="quizBox" class="space-y-4"></div>
+        <div class="flex items-center gap-3 mt-4">
+          <button id="submitQuiz" class="bg-blue-600 text-white rounded-lg px-4 py-2 hover:bg-blue-700">Submit quiz</button>
+          <span id="quizResult" class="text-sm text-slate-600"></span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="assets/app.js"></script>
+  <script>window.LMS.renderCourse();</script>
+</body>
+</html>

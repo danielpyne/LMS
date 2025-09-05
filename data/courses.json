@@ -1,0 +1,20 @@
+[
+  {
+    "id": "data-protection-hair",
+    "title": "Data Protection for Hair Professionals",
+    "summary": "Understand GDPR and practical salon compliance.",
+    "passMark": 70,
+    "lessons": [
+      {
+        "id": "intro",
+        "title": "What is Data Protection?",
+        "file": "lesson-1.md"
+      },
+      {
+        "id": "salon-practice",
+        "title": "Salon Practices & Enforcement",
+        "file": "lesson-2.md"
+      }
+    ]
+  }
+]
